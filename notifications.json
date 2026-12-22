@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "min_interval_seconds": 300,
+  "quiet_hours": {
+    "timezone": "America/New_York",
+    "start": "22:00",
+    "end": "07:00"
+  }
+}

@@ -1,0 +1,11 @@
+*
+!/.gitignore
+!/README.md
+!/home.folders
+!/notifications.json
+!/stage.py
+!/test.py
+!/guest/
+!/guest/inbox.py
+!/guest/review.py
+!/guest/review.json
